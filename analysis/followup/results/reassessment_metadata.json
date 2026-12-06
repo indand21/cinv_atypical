@@ -1,0 +1,31 @@
+{
+  "dt_h": 0.1,
+  "windows": {
+    "acute": [
+      0,
+      24
+    ],
+    "delayed": [
+      24,
+      120
+    ]
+  },
+  "scenario_count": 8,
+  "no_new_parameter_fitting": true,
+  "cross_receptor_scaling": "EC50_r=EC50_D2*Ki_r/Ki_D2; explicit unvalidated source sensitivity",
+  "source_amisulpride_models": {
+    "putamen": {
+      "EC50": 143.6,
+      "Emax": 0.957
+    },
+    "caudate": {
+      "EC50": 59.9,
+      "Emax": 0.901
+    }
+  },
+  "published_pk_source": "de Greef 2011 Table I; amisulpride retains legacy PK; lag zero assumed where unpublished",
+  "legacy_PK_haloperidol_exception": "haloperidol is absent from main inventory; pooled2011 source PK used in both sets",
+  "missingness_bounds": "Optimize one fixed positive EC50 per unresolved receptor across both windows; no IC50-to-Ki conversion; no probability prior. Finite EC50 grid [-25,30] in natural log plus analytic zero/infinity limits, with local refinement.",
+  "source_selection_not_independent_validation": true,
+  "clinical_candidate_selection_allowed": false
+}

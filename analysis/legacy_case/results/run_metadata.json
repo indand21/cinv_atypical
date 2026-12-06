@@ -1,0 +1,52 @@
+{
+  "seed": 20261030,
+  "replicates": 20,
+  "draws_per_replicate": 1000,
+  "total_draws": 20000,
+  "kappa": 0.11867196316358775,
+  "gsds": {
+    "full": 7.4775017610099015,
+    "minus_amisulpride": 2.793997056884394
+  },
+  "rho_scenarios": [
+    0,
+    0.5,
+    1
+  ],
+  "cross_drug_pk": "independent",
+  "same_molecule_parameters": "shared",
+  "rank_population": [
+    "risperidone",
+    "paliperidone",
+    "quetiapine",
+    "aripiprazole",
+    "brexpiprazole",
+    "cariprazine",
+    "amisulpride",
+    "levosulpiride",
+    "ziprasidone",
+    "lurasidone",
+    "asenapine",
+    "iloperidone",
+    "lumateperone",
+    "pimavanserin",
+    "sertindole",
+    "clozapine",
+    "blonanserin",
+    "perospirone"
+  ],
+  "excluded_rank_population": [
+    "both olanzapine regimens",
+    "xanomeline algebraic stress test"
+  ],
+  "mcse_method": "sample SD of independent replicate medians or probabilities divided by sqrt(replicates); median MCSE is asymptotic for the pooled quantile",
+  "max_core_median_mcse_pp": 0.21229288415695544,
+  "max_core_p_closest_mcse": 0.0044328914170989435,
+  "mcse_targets_met": true,
+  "elapsed_seconds": 1340.7085921764374,
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "2.5.2",
+  "pandas": "2.3.3",
+  "no_clinical_model_fit": true,
+  "grade_c_scenarios_not_clinically_qualified": true
+}

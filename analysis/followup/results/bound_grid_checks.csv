@@ -1,0 +1,7 @@
+drug,receptor,max_contribution_difference
+asenapine,5HT3,1.531435568635775e-18
+asenapine,M1,0.0
+amisulpride,5HT3,0.0
+amisulpride,H1,2.42861286636753e-17
+amisulpride,M1,1.3877787807814457e-17
+haloperidol,5HT3,3.2526065174565133e-19

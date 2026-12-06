@@ -1,0 +1,103 @@
+{
+  "publication": {
+    "citation": "Gayathri GR, Ramasubbu MK, Mishra A et al (2026) Add-on oral amisulpride for prevention of chemotherapy-induced nausea and vomiting during highly emetogenic chemotherapy: a randomized double-blind placebo-controlled group sequential trial. J Oncol Pharm Pract 10781552261495003. https://doi.org/10.1177/10781552261495003",
+    "doi": "10.1177/10781552261495003",
+    "pmid": "42858047",
+    "trial_registration": "CTRI/2022/12/048397",
+    "publication_date": "2026-10-10",
+    "publication_locator": "10781552261495003",
+    "outcome_source": "Results and Table 2, page 5"
+  },
+  "design": {
+    "type": "Randomized double-blind placebo-controlled group sequential trial",
+    "population": "Adults receiving highly emetogenic chemotherapy",
+    "observation": "One chemotherapy cycle per participant",
+    "randomized_n": 70,
+    "planned_n": 94,
+    "target_primary_risk_difference_percentage_points": 18,
+    "stopping_reason": "Futility at the second interim analysis",
+    "common_antiemetics": "Intravenous ondansetron and dexamethasone on day 1, then oral dexamethasone on days 2–4",
+    "amisulpride_arm": "25 mg orally before chemotherapy, then 12.5 mg nightly for three days",
+    "control_arm": "Matching placebo"
+  },
+  "outcomes": {
+    "primary_no_nausea": {
+      "definition": "No nausea over 0–96 h",
+      "window_hours": [
+        0,
+        96
+      ],
+      "amisulpride": {
+        "responders": 23,
+        "n": 35,
+        "percent": 65.7
+      },
+      "placebo": {
+        "responders": 20,
+        "n": 35,
+        "percent": 57.1
+      },
+      "reported_risk_difference_percentage_points": 8.6,
+      "reported_95_ci_percentage_points": [
+        -14.2,
+        31.3
+      ],
+      "reported_p_value": 0.461
+    },
+    "protocol_complete_response": {
+      "definition": "No nausea, emesis, or rescue medication use over 0–96 h",
+      "window_hours": [
+        0,
+        96
+      ],
+      "amisulpride": {
+        "responders": 23,
+        "n": 35,
+        "percent": 65.7
+      },
+      "placebo": {
+        "responders": 20,
+        "n": 35,
+        "percent": 57.1
+      },
+      "reported_risk_difference_percentage_points": 8.6,
+      "reported_95_ci_percentage_points": [
+        -14.2,
+        31.3
+      ],
+      "reported_p_value": 0.461
+    },
+    "conventional_complete_response_post_hoc": {
+      "definition": "No emetic episode or rescue medication use over 0–96 h",
+      "window_hours": [
+        0,
+        96
+      ],
+      "amisulpride": {
+        "responders": 28,
+        "n": 35,
+        "percent": 80.0
+      },
+      "placebo": {
+        "responders": 24,
+        "n": 35,
+        "percent": 68.6
+      },
+      "reported_risk_difference_percentage_points": 11.4,
+      "reported_95_ci_percentage_points": [
+        -8.9,
+        31.7
+      ],
+      "reported_p_value": 0.274
+    }
+  },
+  "manuscript_use": {
+    "role": "Contextual randomized clinical evidence in the Discussion",
+    "used_in_historical_arm_count_contrast_analysis": false,
+    "used_to_fit_pk_or_receptor_occupancy": false,
+    "used_to_order_candidates": false,
+    "comparator": "Placebo on a common antiemetic background",
+    "interpretation": "The primary effect estimate remains imprecise. The trial estimated the added effect of oral amisulpride on this background regimen.",
+    "related_trial": "The Herrstedt trial evaluated delayed complete response after an initial intravenous amisulpride dose shared by the oral continuations and oral placebo group (https://doi.org/10.1007/s00520-018-4564-8)."
+  }
+}

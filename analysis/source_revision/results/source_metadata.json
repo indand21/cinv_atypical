@@ -1,0 +1,108 @@
+{
+  "base_scenarios": 8,
+  "overlays": [
+    {
+      "name": "archived_open",
+      "tier": 0,
+      "fitted_pet": false,
+      "oln_m1_ki_nm": 1.9,
+      "reference_dose_mg": 5.0
+    },
+    {
+      "name": "haloperidol_limit",
+      "tier": 1,
+      "fitted_pet": false,
+      "oln_m1_ki_nm": 1.9,
+      "reference_dose_mg": 5.0
+    },
+    {
+      "name": "reviewer_limits",
+      "tier": 2,
+      "fitted_pet": false,
+      "oln_m1_ki_nm": 1.9,
+      "reference_dose_mg": 5.0
+    },
+    {
+      "name": "rat_5ht3",
+      "tier": 3,
+      "fitted_pet": false,
+      "oln_m1_ki_nm": 1.9,
+      "reference_dose_mg": 5.0
+    },
+    {
+      "name": "fitted_pet",
+      "tier": 3,
+      "fitted_pet": true,
+      "oln_m1_ki_nm": 1.9,
+      "reference_dose_mg": 5.0
+    },
+    {
+      "name": "intact_m1",
+      "tier": 3,
+      "fitted_pet": false,
+      "oln_m1_ki_nm": 73.0,
+      "reference_dose_mg": 5.0
+    },
+    {
+      "name": "fitted_pet_intact_m1",
+      "tier": 3,
+      "fitted_pet": true,
+      "oln_m1_ki_nm": 73.0,
+      "reference_dose_mg": 5.0
+    },
+    {
+      "name": "reference_10mg",
+      "tier": 3,
+      "fitted_pet": false,
+      "oln_m1_ki_nm": 1.9,
+      "reference_dose_mg": 10.0
+    }
+  ],
+  "panels": {
+    "core_6": [
+      "D2",
+      "H1",
+      "M1"
+    ],
+    "core_8": [
+      "D2",
+      "5HT3",
+      "H1",
+      "M1"
+    ],
+    "D2_5HT3": [
+      "D2",
+      "5HT3"
+    ],
+    "H1_M1": [
+      "H1",
+      "M1"
+    ],
+    "D2_D3_5HT2A_5HT2C": [
+      "D2",
+      "D3",
+      "5HT2A",
+      "5HT2C"
+    ]
+  },
+  "selected_base_scenario": "published_PK_OLN5.29_AMIputamen",
+  "grid_dt_h": 0.1,
+  "extreme_search": "v3.1 contribution_envelope with 1001 log EC50 points, local refinement, endpoint limits and shared acute/delayed potency.",
+  "open_limits": "Reported endpoints are infima/suprema. A strict assay lower limit can be approached arbitrarily closely.",
+  "scaling": "Non-D2 EC50 = D2 half-maximum EC50 * receptor Ki / D2 Ki. Non-D2 Emax=1. Fitted D2 Emax changes have no automatic effect on the unvalidated between-receptor transfer.",
+  "reference_10mg": "Same four daily olanzapine doses with linear PK scaling from 5 to 10 mg. No background drug occupancy or clinical outcomes simulated.",
+  "fitted": "Published source-specific D2 pairs, with a physical cap on asenapine predictions at 1; the cap never activates at the explored doses. Both regional amisulpride pairs retained in every scenario.",
+  "coordinate_domains": "D2 + 5HT3 and H1 + M1 are descriptive partitions. D2/D3/5HT2A/5HT2C is an exploratory mechanistic panel, with unresolved amisulpride serotonin values. These panels carry no prescribed efficacy or toxicity weights.",
+  "source_ledger": "source_ledger.csv supplements the v3.1 parameter_source_audit.csv used for baseline values and extended receptor choices.",
+  "checks": {
+    "archived_core_rows_matched": 48,
+    "max_abs_archived_difference_pp": 1.4210854715202004e-14,
+    "nonnegative_ordered_bounds": true,
+    "nested_assay_envelopes": true,
+    "max_fitted_asenapine_occupancy_before_capping": 0.9033927160603746,
+    "asenapine_cap_active_in_any_evaluated_case": false,
+    "source_specific_olanzapine_emax_checked": true,
+    "reviewer_limits_retain_overall_core8_intersection": true,
+    "rat_5ht3_removes_overall_core8_intersection": true
+  }
+}

@@ -1,0 +1,7 @@
+scenario,scenario_label,receptors,windows,features,closest_non_olanzapine,closest_median_distance_pp,interpretation,spearman_rank_correlation_vs_legacy
+legacy_32,Legacy 32-feature metric,D2;D3;5HT2A;5HT2C;5HT3;H1;M1;A1,acute;delayed;persistent14;persistent21,32,asenapine,23.290489232757594,Original parent metric; includes A1 and nested persistent windows.,1.0
+without_A1_28,Legacy windows without A1,D2;D3;5HT2A;5HT2C;5HT3;H1;M1,acute;delayed;persistent14;persistent21,28,paliperidone,24.032977813642006,Tests dependence on the biologically unverified A1 coordinate.,0.9263157894736841
+nonoverlap_all_24,"All receptors, non-overlapping windows",D2;D3;5HT2A;5HT2C;5HT3;H1;M1;A1,acute;delayed;persistent14,24,asenapine,26.265483649199872,Removes the nested 120-504 h summary from the distance.,0.9771929824561404
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",D2;5HT3;H1;M1,acute;delayed;persistent14,12,paliperidone,20.583065063204913,Restricts the metric to protocol-defined CINV-relevant coordinates and non-overlapping windows.,0.5263157894736842
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",D2;5HT3;H1;M1,acute;delayed,8,amisulpride,21.056880912986436,Restricts the metric to clinically anchored 0-120 h windows.,0.30701754385964913
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,D2;H1;M1,acute;delayed;persistent14,9,asenapine,15.490695994913683,Omission sensitivity; does not impute 10000 nM placeholders as known absent binding.,0.5210526315789473

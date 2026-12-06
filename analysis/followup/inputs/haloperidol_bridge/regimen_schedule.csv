@@ -1,0 +1,8 @@
+time_h,dose_mg,route,trial_day,source
+0.0,1.0,oral,1,PMID:31013182
+24.0,0.5,oral,2,PMID:31013182
+36.0,0.5,oral,2,PMID:31013182
+48.0,0.5,oral,3,PMID:31013182
+60.0,0.5,oral,3,PMID:31013182
+72.0,0.5,oral,4,PMID:31013182
+84.0,0.5,oral,4,PMID:31013182

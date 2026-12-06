@@ -1,0 +1,20 @@
+# Environment for the OCCUPY CINV JPKPD v2 revision analysis.
+#
+# Python 3.12.4 (Anaconda, MSC v.1929 64 bit AMD64)
+#
+# The interpreter, NumPy and pandas versions below are the ones recorded in
+# results/run_metadata.json by the run that produced the submitted results.
+# SciPy and matplotlib are required by the scripts but were not captured in
+# that run record; the versions below are the ones present in the environment
+# in which the scripts run and the recorded results reproduce. Later runs
+# record the SciPy version in run_metadata.json directly.
+#
+# SciPy is used for: the matrix-exponential fallback for nearly coincident
+# metabolite rates (Eq. S2), beta and normal distributions, Gauss-Legendre and
+# adaptive quadrature for the clinical posteriors, and Brent root-finding for
+# credible limits. matplotlib is used only by the figure scripts.
+
+numpy==2.5.2
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.8

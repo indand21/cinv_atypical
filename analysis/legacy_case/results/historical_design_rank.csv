@@ -1,0 +1,4 @@
+scenario,profiles,rank,nullity,condition
+S1,5,4,4,inf
+S2,18,8,0,12.355217263792046
+S3,21,8,0,10.779726380741934

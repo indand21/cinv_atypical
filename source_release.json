@@ -1,0 +1,12 @@
+{
+  "study": "OCCUPY CINV",
+  "analysis_snapshot": "JPKPD v3.5",
+  "source_esm2_sha256": "0eb9f1c03b66a9b1a4d7b3ddc62730a179fc2f644688361347f2abb7603e7d0e",
+  "distribution": "Analysis code, model inputs, outputs, published aggregate evidence and reproducibility documentation",
+  "scientific_files_byte_identical_to_analysis_snapshot": 114,
+  "files_with_updated_public_documentation": [
+    "analysis/followup/README.md",
+    "analysis/legacy_case/README.txt",
+    "reproduce_revision.py"
+  ]
+}

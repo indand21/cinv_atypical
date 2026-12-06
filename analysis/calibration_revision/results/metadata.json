@@ -1,0 +1,65 @@
+{
+  "seed": 20261030,
+  "batches": 20,
+  "draws_per_batch": 1000,
+  "full_grade_c_gsd": 7.4775017610099015,
+  "kappa": 0.11867196316358775,
+  "grade_c_shift_factor": 3.884960439868133,
+  "core_receptors": [
+    "D2",
+    "5HT3",
+    "H1",
+    "M1"
+  ],
+  "hours": {
+    "acute": [
+      0,
+      24
+    ],
+    "delayed": [
+      24,
+      120
+    ]
+  },
+  "step_hours": 0.5,
+  "rho": [
+    0.0,
+    1.0
+  ],
+  "rank_population": [
+    "risperidone",
+    "paliperidone",
+    "quetiapine",
+    "aripiprazole",
+    "brexpiprazole",
+    "cariprazine",
+    "amisulpride",
+    "levosulpiride",
+    "ziprasidone",
+    "lurasidone",
+    "asenapine",
+    "iloperidone",
+    "lumateperone",
+    "pimavanserin",
+    "sertindole",
+    "clozapine",
+    "blonanserin",
+    "perospirone"
+  ],
+  "anchors_sha256": "046b18373e2a109928488b561a09d6c48759ef8460969ea843718bff18aef13c",
+  "verified_frozen_max_abs_differences": {
+    "distance_median_pp": 1.4210854715202004e-14,
+    "p_closest": 0.0,
+    "distance_median_mcse_pp": 3.3306690738754696e-16,
+    "p_closest_mcse": 9.107298248878237e-17
+  },
+  "calibration": "Log residual is log(PET EC50 / converted EC50). Centered SD uses n-1. Geometric RMS error about zero uses n.",
+  "rank_estimand": "Probability of smallest eight-coordinate RMS distance to olanzapine 5 mg among 18 candidates under a specified scenario.",
+  "scenarios": {
+    "frozen": "Original inputs and full Grade C width.",
+    "amisulpride_sentinels_zero_binding": "Keep the panel and D2 profile. Set amisulpride blockade for all three 10000 nM sentinel receptors to zero in both windows. Leave every other drug unchanged.",
+    "grade_c_medians_shifted": "Multiply all affinity-derived EC50 medians, including metabolites, by the held-out geometric mean excluding amisulpride/D2. Retain PET anchors, PK, grade-specific widths and normal draws. This is a directional sensitivity, not a validated recalibration."
+  },
+  "mcse": "Independent-batch standard deviation divided by sqrt(batches). Deltas use paired batch differences. Median differences compare pooled medians. These are simulation precision estimates.",
+  "interpretation": "Counterfactuals test sensitivity of the model ordering. A zero-binding limit is not an assay estimate. Heterogeneous held-out D2/5-HT2A anchors do not identify a common shift for all receptors. D3 is outside the tested panel."
+}

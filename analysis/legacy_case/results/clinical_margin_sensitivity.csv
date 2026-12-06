@@ -1,0 +1,43 @@
+endpoint,candidate,margin,probability_similar
+overall complete nausea prevention,haloperidol,0.05,0.33382213383451154
+overall complete nausea prevention,haloperidol,0.075,0.48253386801887105
+overall complete nausea prevention,haloperidol,0.1,0.6120367413624572
+overall complete nausea prevention,haloperidol,0.125,0.7197128669775048
+overall complete nausea prevention,haloperidol,0.15,0.8051764634633258
+acute complete nausea prevention,haloperidol,0.05,0.3946167502756086
+acute complete nausea prevention,haloperidol,0.075,0.5605019073271522
+acute complete nausea prevention,haloperidol,0.1,0.6957478819310289
+acute complete nausea prevention,haloperidol,0.125,0.7992269537535509
+acute complete nausea prevention,haloperidol,0.15,0.8737244749741446
+delayed complete nausea prevention,haloperidol,0.05,0.30397352193946936
+delayed complete nausea prevention,haloperidol,0.075,0.44296056040238974
+delayed complete nausea prevention,haloperidol,0.1,0.5676392816189121
+delayed complete nausea prevention,haloperidol,0.125,0.6752540543127965
+delayed complete nausea prevention,haloperidol,0.15,0.7644837738250682
+overall complete emesis prevention,haloperidol,0.05,0.3734792359214513
+overall complete emesis prevention,haloperidol,0.075,0.5339971503648719
+overall complete emesis prevention,haloperidol,0.1,0.6681345208040875
+overall complete emesis prevention,haloperidol,0.125,0.7739424548385853
+overall complete emesis prevention,haloperidol,0.15,0.8528299160662531
+acute complete emesis prevention,haloperidol,0.05,0.5136750669630988
+acute complete emesis prevention,haloperidol,0.075,0.6952292247419251
+acute complete emesis prevention,haloperidol,0.1,0.8205012874060038
+acute complete emesis prevention,haloperidol,0.125,0.9000985616535015
+acute complete emesis prevention,haloperidol,0.15,0.9472459471773982
+delayed complete emesis prevention,haloperidol,0.05,0.4293475979615284
+delayed complete emesis prevention,haloperidol,0.075,0.6026839724887485
+delayed complete emesis prevention,haloperidol,0.1,0.7379666860547773
+delayed complete emesis prevention,haloperidol,0.125,0.8361557681741144
+delayed complete emesis prevention,haloperidol,0.15,0.902769779087778
+delayed complete response,olanzapine_10,0.05,0.2965614194945967
+delayed complete response,olanzapine_10,0.075,0.46336991712180153
+delayed complete response,olanzapine_10,0.1,0.6273267469930901
+delayed complete response,olanzapine_10,0.125,0.767959583335236
+delayed complete response,olanzapine_10,0.15,0.8716949920689029
+overall complete response,olanzapine_10,0.05,0.4077541783510328
+overall complete response,olanzapine_10,0.075,0.5796610791177811
+overall complete response,olanzapine_10,0.1,0.7193358933818365
+overall complete response,olanzapine_10,0.125,0.8246458091018593
+overall complete response,olanzapine_10,0.15,0.8980362031958131
+illustrative counts 29/32 versus 30/32,illustration,0.1,0.8205012875307536
+illustrative counts 23/32 versus 22/32,illustration,0.1,0.6120367413624461

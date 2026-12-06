@@ -1,0 +1,11 @@
+scenario,max_change_pp,drug,receptor
+affinity_x0.5,16.92508712176635,olanzapine,alpha1
+affinity_x2,16.92508712176635,olanzapine_10,alpha1
+alpha_0,19.528337222452162,aripiprazole,D3
+alpha_0.5,31.11399433282917,cariprazine,D3
+alternative_calibration,46.49788698396259,risperidone,D2
+ki_only,78.78503618250384,amisulpride,D2
+no_metabolites,64.849601766539,quetiapine,5HT2A
+reference,0.0,olanzapine,D2
+site_partition_0.2,37.74870343718148,olanzapine_10,5HT2C
+site_partition_5,37.75969256466722,olanzapine_10,5HT3

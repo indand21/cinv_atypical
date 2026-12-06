@@ -1,0 +1,56 @@
+[
+  {
+    "name": "vernaleken2004.pdf",
+    "url": "https://download.uni-mainz.de/fb09-ak-roesch/Roesch_Puplikationen/149_Vernaleken_Neuropsychopharm_2004.pdf",
+    "http_status": 200,
+    "valid_payload": true,
+    "bytes": 162408,
+    "sha256": "7a3bd3c4628521f8dbd1fcf1fb559249f6242892ac2a93681bdb5ed84369be9a",
+    "final_url": "https://download.uni-mainz.de/fb09-ak-roesch/Roesch_Puplikationen/149_Vernaleken_Neuropsychopharm_2004.pdf"
+  },
+  {
+    "name": "bymaster1997.pdf",
+    "url": "https://www.psychiatrist.com/wp-content/uploads/2021/02/18650_vitro-vivo-biochemistry-olanzapine-novel-atypical.pdf",
+    "http_status": 200,
+    "valid_payload": true,
+    "bytes": 64976,
+    "sha256": "6d08061c839443b1a1419eb64285c376b9f44e74b12cedc921de2e86dddf7121",
+    "final_url": "https://www.psychiatrist.com/wp-content/uploads/2021/02/18650_vitro-vivo-biochemistry-olanzapine-novel-atypical.pdf"
+  },
+  {
+    "name": "schoemaker1997.pdf",
+    "url": "https://citeseerx.ist.psu.edu/document?doi=35b37215cd92b7503c328c74de60795754d28012&repid=rep1&type=pdf",
+    "http_status": 200,
+    "valid_payload": true,
+    "bytes": 457769,
+    "sha256": "598a8bfcea5957221373c79b57d382790f1e88ca948e0673d98debff20e0f356",
+    "final_url": "https://web.archive.org/web/20240411023448/https://citeseerx.ist.psu.edu/document?repid=rep1&type=pdf&doi=35b37215cd92b7503c328c74de60795754d28012"
+  },
+  {
+    "name": "primary_pubmed.xml",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=8996185,18308814,9201802,10789875,6831826,1579624,15918525,15683553,18595716,39572369,973962,9754984&retmode=xml",
+    "http_status": 200,
+    "valid_payload": true,
+    "bytes": 117680,
+    "sha256": "804ad4f3b220e13dad300ba5bf5130fcb08b5711de1db559ec70b853587f222e",
+    "final_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=8996185,18308814,9201802,10789875,6831826,1579624,15918525,15683553,18595716,39572369,973962,9754984&retmode=xml"
+  },
+  {
+    "name": "degreef2011.html",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3032087/",
+    "http_status": 200,
+    "valid_payload": true,
+    "bytes": 205476,
+    "sha256": "bc0488b55f7290faf19b5ea41d093919627a76ffad5a72aec2f8caee604031f4",
+    "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3032087/"
+  },
+  {
+    "name": "amisulpride_pk2011.html",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3163372/",
+    "http_status": 200,
+    "valid_payload": true,
+    "bytes": 190365,
+    "sha256": "d6b30b206613974e86e7e6f59b69781229ea137d29e9429167cf1c4ce62239be",
+    "final_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3163372/"
+  }
+]

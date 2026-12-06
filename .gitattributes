@@ -1,0 +1,5 @@
+analysis/** -text
+clinical_evidence/** -text
+reproduce_revision.py -text
+*.md text eol=lf
+analysis/**/*.md -text

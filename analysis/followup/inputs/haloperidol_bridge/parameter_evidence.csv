@@ -1,0 +1,14 @@
+parameter,value,units,species,assay_type,source,confidence,qualification_note
+MW,375.86,g/mol,not applicable,molecular mass,PubChem CID 3559,high,fixed
+fu_plasma,0.104,fraction,human,in-vitro plasma binding,PMID:973962,medium,89.6% bound; used for assay-to-plasma scaling
+absorption_half_life,0.37,h,human,oral/IV PK,PMID:6831826,medium,healthy men; SD 0.18 h
+oral_lag_time,0.82,h,human,oral/IV PK,PMID:6831826,medium,healthy men; SD 0.25 h
+absolute_bioavailability,0.65,fraction,human,oral/IV PK,PMID:6831826,medium,SD 0.14; conflicts with 0.35 +/- 0.08 in PMID:1579624
+systemic_clearance,11.8,mL/kg/min,human,intravenous PK,PMID:6831826,medium,SD 2.9; structural scenario only
+steady_state_volume,17.8,L/kg,human,intravenous PK,PMID:6831826,medium,SD 6.5; multicompartment disposition
+D2_plasma_EC50,0.51,ng/mL,human,11C-raclopride PET plus measured plasma,PMID:9201802,high,n=12; direct total-plasma occupancy anchor
+D2_plasma_EC50_validation,0.4,ng/mL,human,prospective 11C-raclopride PET validation,PMID:10789875,high,n=21; external validation equation
+D2_Ki,1.4,nM,human,single-protein binding,PMID:18595716; CHEMBL992743,medium,used only to scale non-D2 assays to the PET anchor
+H1_Ki,440.0,nM,human,cloned H1 single-protein binding,PMID:18595716; CHEMBL992748,medium,direct protein target; ChEMBL confidence score 9
+M1_Ki,1600.0,nM,human,cloned M1 single-protein binding,PMID:18595716; CHEMBL992740,medium,direct protein target; ChEMBL confidence score 9
+5HT3_functional_IC50,12960.0,nM,NCB-20 cells,whole-cell patch clamp,PMID:39572369,low,noncompetitive functional IC50; not human in-vivo occupancy

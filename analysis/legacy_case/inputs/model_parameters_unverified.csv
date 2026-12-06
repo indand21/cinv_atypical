@@ -1,0 +1,428 @@
+drug,parameter,value,units,description,source,confidence,evidence_grade,verification_status
+olanzapine,ka,0.8,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,V,1000,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,CL,21.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,dose,5.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,MW,312.4,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,fu,0.07,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,ka,0.8,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,V,1000,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,CL,21.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,dose,10.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,MW,312.4,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,fu,0.07,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+risperidone,ka,1.5,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+risperidone,tlag,0.2,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+risperidone,V,77,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+risperidone,CL,17.8,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+risperidone,dose,2.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+risperidone,MW,410.5,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+risperidone,fu,0.1,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+risperidone,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+risperidone,met:paliperidone:fm,0.7,fraction,Metabolite fm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+risperidone,met:paliperidone:Vm,487,L (basis unverified),Metabolite Vm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+risperidone,met:paliperidone:CLm,9.0,L/h (basis unverified),Metabolite CLm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+risperidone,met:paliperidone:MWm,426.5,g/mol,Metabolite MWm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+risperidone,met:paliperidone:fum,0.26,fraction,Metabolite fum,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,ka,0.9,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,tlag,0.3,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,V,487,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,CL,14.7,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,dose,6.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,MW,426.5,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,fu,0.26,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,ka,1.6,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,tlag,0.2,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,V,600,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,CL,59.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,dose,50.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,MW,383.5,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,fu,0.17,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,met:norquetiapine:fm,0.3,fraction,Metabolite fm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,met:norquetiapine:Vm,800,L (basis unverified),Metabolite Vm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,met:norquetiapine:CLm,46.0,L/h (basis unverified),Metabolite CLm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,met:norquetiapine:MWm,369.5,g/mol,Metabolite MWm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,met:norquetiapine:fum,0.15,fraction,Metabolite fum,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,ka,0.6,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,V,404,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,CL,3.7,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,dose,10.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,MW,448.4,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,fu,0.01,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,regimen,0,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,met:dehydroaripiprazole:fm,0.4,fraction,Metabolite fm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,met:dehydroaripiprazole:Vm,500,L (basis unverified),Metabolite Vm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,met:dehydroaripiprazole:CLm,3.7,L/h (basis unverified),Metabolite CLm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,met:dehydroaripiprazole:MWm,446.4,g/mol,Metabolite MWm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,met:dehydroaripiprazole:fum,0.01,fraction,Metabolite fum,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,ka,0.6,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,V,110,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,CL,0.84,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,dose,2.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,MW,433.6,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,fu,0.006,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,regimen,0,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,ka,0.5,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,V,900,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,CL,10.4,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,dose,1.5,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,MW,427.8,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,fu,0.04,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,regimen,0,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,met:DDCAR:fm,0.3,fraction,Metabolite fm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,met:DDCAR:Vm,1500,L (basis unverified),Metabolite Vm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,met:DDCAR:CLm,3.1,L/h (basis unverified),Metabolite CLm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,met:DDCAR:MWm,399.8,g/mol,Metabolite MWm,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,met:DDCAR:fum,0.04,fraction,Metabolite fum,model_parameters.py PK metabolite entry,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,ka,1.2,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,tlag,0.3,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,V,406,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,CL,23.5,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,dose,50.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,MW,369.5,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,fu,0.84,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,ka,0.7,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,tlag,0.4,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,V,300,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,CL,30.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,dose,25.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,MW,341.4,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,fu,0.6,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,ka,0.5,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,V,105,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,CL,10.4,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,dose,40.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,MW,412.9,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,fu,0.001,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,ka,1.0,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,V,6173,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,CL,238.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,dose,40.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,MW,492.7,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,fu,0.01,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+asenapine,ka,2.5,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+asenapine,tlag,0.1,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+asenapine,V,6100,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+asenapine,CL,176.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+asenapine,dose,5.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+asenapine,MW,285.8,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+asenapine,fu,0.05,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+asenapine,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,ka,0.8,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,tlag,0.4,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,V,1340,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,CL,51.6,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,dose,6.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,MW,426.5,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,fu,0.05,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,ka,1.4,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,tlag,0.3,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,V,4100,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,CL,158.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,dose,42.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,MW,393.5,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,fu,0.03,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,ka,0.5,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,V,2173,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,CL,26.4,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,dose,34.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,MW,427.5,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,fu,0.05,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,regimen,0,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+sertindole,ka,0.35,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+sertindole,tlag,0.5,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+sertindole,V,1400,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+sertindole,CL,13.5,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+sertindole,dose,12.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+sertindole,MW,440.9,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+sertindole,fu,0.01,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+sertindole,regimen,0,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+clozapine,ka,1.0,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+clozapine,tlag,0.3,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+clozapine,V,500,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+clozapine,CL,29.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+clozapine,dose,100.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+clozapine,MW,326.8,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+clozapine,fu,0.05,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+clozapine,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,ka,1.0,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,tlag,0.3,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,V,1000,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,CL,58.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,dose,8.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,MW,367.5,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,fu,0.007,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+perospirone,ka,1.3,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+perospirone,tlag,0.2,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+perospirone,V,200,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+perospirone,CL,60.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+perospirone,dose,8.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+perospirone,MW,426.6,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+perospirone,fu,0.1,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+perospirone,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,ka,1.2,1/h,ka,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,tlag,0.3,h,tlag,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,V,400,L (declared V/F),V,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,CL,69.0,L/h (declared CL/F),CL,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,dose,100.0,mg,dose,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,MW,281.4,g/mol,MW,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,fu,0.3,fraction,fu,model_parameters.py PK,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,regimen,0;24;48;72,h after first dose,Dose administration times,model_parameters.py PK; scenario assumption,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,Ki:D2,20,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,Ki:D3,50,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,Ki:5HT2A,4,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,Ki:5HT2C,11,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,Ki:5HT3,57,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,Ki:H1,7,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,Ki:M1,26,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,Ki:alpha1,19,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,Ki:D2,20,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,Ki:D3,50,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,Ki:5HT2A,4,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,Ki:5HT2C,11,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,Ki:5HT3,57,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,Ki:H1,7,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,Ki:M1,26,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+olanzapine_10,Ki:alpha1,19,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+risperidone,Ki:D2,3.1,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+risperidone,Ki:D3,9.6,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+risperidone,Ki:5HT2A,0.16,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+risperidone,Ki:5HT2C,25,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+risperidone,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+risperidone,Ki:H1,20,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+risperidone,Ki:M1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+risperidone,Ki:alpha1,2.7,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:D2,2.8,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:D3,4.4,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:5HT2A,1.1,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:5HT2C,48,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:H1,19,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:M1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:alpha1,4.0,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,Ki:D2,380,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,Ki:D3,940,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,Ki:5HT2A,220,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,Ki:5HT2C,1500,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,Ki:H1,11,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,Ki:M1,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+quetiapine,Ki:alpha1,7.0,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,Ki:D2,0.95,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,Ki:D3,0.8,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,Ki:5HT2A,8.7,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,Ki:5HT2C,76,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,Ki:5HT3,630,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,Ki:H1,28,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,Ki:M1,6800,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,Ki:alpha1,26,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,Ki:D2,0.3,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,Ki:D3,1.1,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,Ki:5HT2A,0.47,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,Ki:5HT2C,34,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,Ki:5HT3,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,Ki:H1,19,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,Ki:M1,6700,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,Ki:alpha1,0.17,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,Ki:D2,0.49,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,Ki:D3,0.085,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,Ki:5HT2A,19,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,Ki:5HT2C,134,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,Ki:5HT3,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,Ki:H1,23,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,Ki:M1,6800,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,Ki:alpha1,155,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,Ki:D2,2.8,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,Ki:D3,3.2,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,Ki:5HT2A,8300,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,Ki:5HT2C,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,Ki:H1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,Ki:M1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+amisulpride,Ki:alpha1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,Ki:D2,15,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,Ki:D3,20,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,Ki:5HT2A,5000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,Ki:5HT2C,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,Ki:5HT3,5000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,Ki:H1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,Ki:M1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+levosulpiride,Ki:alpha1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,Ki:D2,3.1,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,Ki:D3,7.2,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,Ki:5HT2A,0.4,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,Ki:5HT2C,1.3,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,Ki:H1,47,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,Ki:M1,5100,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+ziprasidone,Ki:alpha1,10,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,Ki:D2,1.0,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,Ki:D3,15.7,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,Ki:5HT2A,0.5,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,Ki:5HT2C,415,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,Ki:5HT3,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,Ki:H1,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,Ki:M1,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lurasidone,Ki:alpha1,48,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+asenapine,Ki:D2,1.3,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+asenapine,Ki:D3,0.42,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+asenapine,Ki:5HT2A,0.06,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+asenapine,Ki:5HT2C,0.03,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+asenapine,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+asenapine,Ki:H1,1.0,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+asenapine,Ki:M1,8130,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+asenapine,Ki:alpha1,1.2,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,Ki:D2,6.3,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,Ki:D3,7.1,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,Ki:5HT2A,5.6,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,Ki:5HT2C,43,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,Ki:H1,473,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,Ki:M1,4900,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+iloperidone,Ki:alpha1,0.36,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,Ki:D2,32,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,Ki:D3,100,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,Ki:5HT2A,0.54,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,Ki:5HT2C,173,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,Ki:5HT3,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,Ki:H1,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,Ki:M1,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,Ki:alpha1,73,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,Ki:D2,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,Ki:D3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,Ki:5HT2A,0.087,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,Ki:5HT2C,0.44,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,Ki:H1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,Ki:M1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+pimavanserin,Ki:alpha1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+sertindole,Ki:D2,0.45,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+sertindole,Ki:D3,2.0,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+sertindole,Ki:5HT2A,0.2,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+sertindole,Ki:5HT2C,0.9,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+sertindole,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+sertindole,Ki:H1,130,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+sertindole,Ki:M1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+sertindole,Ki:alpha1,1.4,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+clozapine,Ki:D2,160,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+clozapine,Ki:D3,240,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+clozapine,Ki:5HT2A,5.4,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+clozapine,Ki:5HT2C,9.4,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+clozapine,Ki:5HT3,95,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+clozapine,Ki:H1,1.1,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+clozapine,Ki:M1,1.9,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+clozapine,Ki:alpha1,7.0,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,Ki:D2,0.14,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,Ki:D3,0.5,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,Ki:5HT2A,0.81,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,Ki:5HT2C,26,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,Ki:5HT3,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,Ki:H1,765,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,Ki:M1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+blonanserin,Ki:alpha1,27,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+perospirone,Ki:D2,1.4,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+perospirone,Ki:D3,3.0,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+perospirone,Ki:5HT2A,0.6,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+perospirone,Ki:5HT2C,30,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+perospirone,Ki:5HT3,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+perospirone,Ki:H1,10,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+perospirone,Ki:M1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+perospirone,Ki:alpha1,14,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,Ki:D2,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,Ki:D3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,Ki:5HT2A,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,Ki:5HT2C,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,Ki:5HT3,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,Ki:H1,1000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,Ki:M1,3.0,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,Ki:alpha1,10000,nM,parent receptor affinity,model_parameters.py KI,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:D2,2.8,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:D3,4.4,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:5HT2A,1.1,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:5HT2C,48,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:5HT3,10000,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:H1,19,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:M1,10000,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+paliperidone,Ki:alpha1,4.0,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+norquetiapine,Ki:D2,50,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+norquetiapine,Ki:D3,100,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+norquetiapine,Ki:5HT2A,2.9,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+norquetiapine,Ki:5HT2C,30,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+norquetiapine,Ki:5HT3,10000,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+norquetiapine,Ki:H1,14,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+norquetiapine,Ki:M1,38,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+norquetiapine,Ki:alpha1,30,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,Ki:D2,0.5,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,Ki:D3,1.0,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,Ki:5HT2A,10,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,Ki:5HT2C,100,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,Ki:5HT3,1000,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,Ki:H1,40,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,Ki:M1,6800,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,Ki:alpha1,30,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,Ki:D2,0.6,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,Ki:D3,0.1,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,Ki:5HT2A,20,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,Ki:5HT2C,140,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,Ki:5HT3,1000,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,Ki:H1,25,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,Ki:M1,6800,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,Ki:alpha1,160,nM,metabolite receptor affinity,model_parameters.py KI_MET,Unverified model input,,Primary source not supplied for this exact value
+aripiprazole,alpha:D2/D3,0.25,dimensionless,Assumed intrinsic activity surrogate,model_parameters.py ALPHA,Unverified model input,,Primary source not supplied for this exact value
+dehydroaripiprazole,alpha:D2/D3,0.25,dimensionless,Assumed intrinsic activity surrogate,model_parameters.py ALPHA,Unverified model input,,Primary source not supplied for this exact value
+brexpiprazole,alpha:D2/D3,0.15,dimensionless,Assumed intrinsic activity surrogate,model_parameters.py ALPHA,Unverified model input,,Primary source not supplied for this exact value
+cariprazine,alpha:D2/D3,0.15,dimensionless,Assumed intrinsic activity surrogate,model_parameters.py ALPHA,Unverified model input,,Primary source not supplied for this exact value
+DDCAR,alpha:D2/D3,0.15,dimensionless,Assumed intrinsic activity surrogate,model_parameters.py ALPHA,Unverified model input,,Primary source not supplied for this exact value
+lumateperone,alpha:D2/D3,0.3,dimensionless,Assumed intrinsic activity surrogate,model_parameters.py ALPHA,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,alpha:D2/D3,0.0,dimensionless,Assumed intrinsic activity surrogate,model_parameters.py ALPHA,Unverified model input,,Primary source not supplied for this exact value
+xanomeline,alpha:M1,1.8,dimensionless,Assumed intrinsic activity surrogate,model_parameters.py ALPHA,Unverified model input,,Primary source not supplied for this exact value
+olanzapine,PET_EC50:D2,10.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,A,Primary source not supplied for this exact value
+olanzapine_10,PET_EC50:D2,10.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,A,Primary source not supplied for this exact value
+risperidone,PET_EC50:D2,12.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,A,Primary source not supplied for this exact value
+clozapine,PET_EC50:D2,350.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,A,Primary source not supplied for this exact value
+ziprasidone,PET_EC50:D2,40.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,A,Primary source not supplied for this exact value
+aripiprazole,PET_EC50:D2,7.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,A,Primary source not supplied for this exact value
+quetiapine,PET_EC50:D2,400.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,B,Primary source not supplied for this exact value
+amisulpride,PET_EC50:D2,250.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,B,Primary source not supplied for this exact value
+paliperidone,PET_EC50:D2,12.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,B,Primary source not supplied for this exact value
+lurasidone,PET_EC50:D2,30.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,B,Primary source not supplied for this exact value
+asenapine,PET_EC50:D2,2.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,B,Primary source not supplied for this exact value
+sertindole,PET_EC50:D2,8.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,B,Primary source not supplied for this exact value
+iloperidone,PET_EC50:D2,6.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_D2_PET,Unverified model input,B,Primary source not supplied for this exact value
+olanzapine,PET_EC50:5HT2A,1.5,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_5HT2A_PET,Unverified model input,B,Primary source not supplied for this exact value
+olanzapine_10,PET_EC50:5HT2A,1.5,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_5HT2A_PET,Unverified model input,B,Primary source not supplied for this exact value
+risperidone,PET_EC50:5HT2A,1.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_5HT2A_PET,Unverified model input,B,Primary source not supplied for this exact value
+lumateperone,PET_EC50:5HT2A,2.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_5HT2A_PET,Unverified model input,B,Primary source not supplied for this exact value
+clozapine,PET_EC50:5HT2A,25.0,ng/mL total plasma,Claimed PET anchor; assay and exposure definition require verification,model_parameters.py EC50_5HT2A_PET,Unverified model input,B,Primary source not supplied for this exact value
+analysis,PK_CV:CL,0.3,fraction,Assumed drug-level uncertainty,Study model PK_CV; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,PK_CV:V,0.3,fraction,Assumed drug-level uncertainty,Study model PK_CV; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,PK_CV:ka,0.4,fraction,Assumed drug-level uncertainty,Study model PK_CV; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,PK_CV:CLm,0.3,fraction,Assumed drug-level uncertainty,Study model PK_CV; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,EC50_GSD:A,1.25,fold,Model EC50 uncertainty,Study model GRADE_GSD; C uses unverified calibration residual,Unverified model input,,Primary source not supplied for this exact value
+analysis,EC50_GSD:B,1.8,fold,Model EC50 uncertainty,Study model GRADE_GSD; C uses unverified calibration residual,Unverified model input,,Primary source not supplied for this exact value
+analysis,EC50_GSD:C,3.5518439561948103,fold,Model EC50 uncertainty,Study model GRADE_GSD; C uses unverified calibration residual,Unverified model input,,Primary source not supplied for this exact value
+analysis,N_MC,400,draws,Analysis setting,Analysis scripts; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,seed,20260911,integer,Analysis setting,Analysis scripts; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,grid_step,0.5,h,Analysis setting,Analysis scripts; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,horizon,480,h,Analysis setting,Analysis scripts; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,n_per_arm,100,hypothetical participants,Analysis setting,Analysis scripts; assumption,Unverified model input,,Primary source not supplied for this exact value
+analysis,p0,0.65,probability,Analysis setting,Analysis scripts; assumption,Unverified model input,,Primary source not supplied for this exact value

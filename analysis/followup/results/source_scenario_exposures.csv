@@ -1,0 +1,9 @@
+pk_scenario,drug,cmax_ng_ml,tmax_h,auc0_120_ng_h_ml,ami_pk_unqualified_legacy,zero_lag_assumed_for_published_models
+legacy_PK,olanzapine,10.13618754316951,76.2,754.9232366668689,True,False
+legacy_PK,asenapine,1.4702456525036973,73.7,100.09291869863908,True,False
+legacy_PK,amisulpride,142.16297212880482,74.7,8322.582648979525,True,False
+legacy_PK,haloperidol,0.9955687993144559,88.0,83.94605529214142,True,True
+published_PK,olanzapine,9.477676788910136,76.9,729.1953635033306,True,True
+published_PK,asenapine,4.161963687501354,73.2,137.13165457501538,True,True
+published_PK,amisulpride,142.16297212880482,74.7,8322.582648979525,True,True
+published_PK,haloperidol,0.9955687993144559,88.0,83.94605529214142,True,True

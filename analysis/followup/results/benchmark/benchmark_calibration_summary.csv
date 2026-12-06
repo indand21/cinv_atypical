@@ -1,0 +1,7 @@
+method,descriptive_expected_calibration_error
+complete_correct,0.012279625000000028
+complete_high_correlation,0.073647875
+complete_independent,0.028883125000000016
+complete_understated_noise,0.06792975000000002
+missing_5HT3_fixed_placeholder,0.009733249999999997
+missing_5HT3_propagated,0.010041124999999986

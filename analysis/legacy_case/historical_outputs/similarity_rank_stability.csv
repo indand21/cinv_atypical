@@ -1,0 +1,115 @@
+scenario,scenario_label,drug,label,features,median_distance_pp,distance_lo_pp,distance_hi_pp,median_rank,probability_best_non_olanzapine,probability_top3_non_olanzapine,probability_within_20pp
+legacy_32,Legacy 32-feature metric,risperidone,Risperidone 2 mg,32,32.78471723470539,18.3407053670343,47.80833462621559,13.0,0.029,0.102,0.04
+legacy_32,Legacy 32-feature metric,paliperidone,Paliperidone 6 mg,32,26.057971717278665,15.71532471006808,35.48348889986881,6.0,0.036,0.23,0.114
+legacy_32,Legacy 32-feature metric,quetiapine,Quetiapine 50 mg,32,27.327864154642974,17.636469533500346,38.55605947720491,7.0,0.111,0.311,0.083
+legacy_32,Legacy 32-feature metric,aripiprazole,Aripiprazole 10 mg (single),32,29.692576787145633,19.962780847462682,40.82032038666145,10.0,0.006,0.036,0.026
+legacy_32,Legacy 32-feature metric,brexpiprazole,Brexpiprazole 2 mg (single),32,32.166271075795464,21.1688184756835,42.85600166852313,13.0,0.0,0.009,0.013
+legacy_32,Legacy 32-feature metric,cariprazine,Cariprazine 1.5 mg (single),32,38.756852370803614,26.773172225790557,50.70748309377007,18.0,0.0,0.0,0.0
+legacy_32,Legacy 32-feature metric,amisulpride,Amisulpride 50 mg,32,30.992833008409207,20.80481217322407,38.71536891780877,11.0,0.025,0.078,0.014
+legacy_32,Legacy 32-feature metric,levosulpiride,Levosulpiride 25 mg,32,34.48415787651463,25.244216713749385,43.378469916259434,15.0,0.0,0.004,0.0
+legacy_32,Legacy 32-feature metric,ziprasidone,Ziprasidone 40 mg,32,24.454180302640513,13.02714962247924,38.151314265038714,4.0,0.035,0.327,0.236
+legacy_32,Legacy 32-feature metric,lurasidone,Lurasidone 40 mg,32,30.244020679116137,14.931854566802055,44.82872735461539,11.0,0.016,0.064,0.108
+legacy_32,Legacy 32-feature metric,asenapine,Asenapine 5 mg,32,23.290489232757594,12.582539067025166,36.61968754067382,3.0,0.207,0.51,0.28
+legacy_32,Legacy 32-feature metric,iloperidone,Iloperidone 6 mg,32,28.211857580880277,16.576495497327315,40.93296913355871,9.0,0.015,0.059,0.102
+legacy_32,Legacy 32-feature metric,lumateperone,Lumateperone 42 mg,32,27.07007134976476,13.154746674014458,38.782535654279634,7.0,0.046,0.187,0.152
+legacy_32,Legacy 32-feature metric,pimavanserin,Pimavanserin 34 mg (single),32,34.90050274758775,21.68568108593092,48.7284627207067,15.0,0.0,0.009,0.014
+legacy_32,Legacy 32-feature metric,sertindole,Sertindole 12 mg (single),32,24.061111480988586,10.981799331102296,37.45731015551928,4.0,0.223,0.469,0.308
+legacy_32,Legacy 32-feature metric,clozapine,Clozapine 100 mg,32,28.333392644861995,17.58353395177927,37.284851136078274,9.0,0.147,0.274,0.059
+legacy_32,Legacy 32-feature metric,blonanserin,Blonanserin 8 mg,32,31.98116894461466,19.52372568856601,45.55597986264555,13.0,0.0,0.002,0.034
+legacy_32,Legacy 32-feature metric,perospirone,Perospirone 8 mg,32,24.91904869571089,13.914782763264466,37.564696626786805,5.0,0.104,0.329,0.214
+legacy_32,Legacy 32-feature metric,xanomeline,Xanomeline 100 mg (algebraic stress test),32,37.2114821073377,25.295286563279124,54.65959548851912,17.5,0.0,0.0,0.002
+without_A1_28,Legacy windows without A1,risperidone,Risperidone 2 mg,28,30.418626494638882,16.442450152267934,46.5707122233876,10.0,0.052,0.163,0.097
+without_A1_28,Legacy windows without A1,paliperidone,Paliperidone 6 mg,28,24.032977813642006,12.853085684913385,34.801660944189926,4.0,0.11,0.432,0.214
+without_A1_28,Legacy windows without A1,quetiapine,Quetiapine 50 mg,28,25.48932323259975,14.707526398591009,37.85435636388803,4.0,0.186,0.436,0.192
+without_A1_28,Legacy windows without A1,aripiprazole,Aripiprazole 10 mg (single),28,31.041623198804107,20.411249401746133,43.41020871417028,12.0,0.003,0.018,0.023
+without_A1_28,Legacy windows without A1,brexpiprazole,Brexpiprazole 2 mg (single),28,29.81350139873944,17.004921192232096,42.552447017687655,10.0,0.011,0.048,0.067
+without_A1_28,Legacy windows without A1,cariprazine,Cariprazine 1.5 mg (single),28,39.15742649743215,26.81656870816719,51.60927214345357,18.0,0.0,0.0,0.0
+without_A1_28,Legacy windows without A1,amisulpride,Amisulpride 50 mg,28,32.2430663778803,21.53883038614106,40.07150503195192,13.0,0.013,0.057,0.007
+without_A1_28,Legacy windows without A1,levosulpiride,Levosulpiride 25 mg,28,35.41534645081488,25.522638919027308,44.33863953862958,16.0,0.0,0.001,0.001
+without_A1_28,Legacy windows without A1,ziprasidone,Ziprasidone 40 mg,28,25.295231884388258,13.0375196019974,39.89091801414318,6.0,0.035,0.188,0.221
+without_A1_28,Legacy windows without A1,lurasidone,Lurasidone 40 mg,28,30.019826852138056,13.928167282417471,45.60408566780142,11.0,0.009,0.086,0.131
+without_A1_28,Legacy windows without A1,asenapine,Asenapine 5 mg,28,24.689713497715324,13.245470867843053,39.04215462005654,5.0,0.104,0.341,0.206
+without_A1_28,Legacy windows without A1,iloperidone,Iloperidone 6 mg,28,27.919358685545507,14.709787841837551,42.138024994039036,9.0,0.023,0.094,0.155
+without_A1_28,Legacy windows without A1,lumateperone,Lumateperone 42 mg,28,27.396495623680167,12.077815633633087,40.05688560735769,8.0,0.059,0.193,0.16
+without_A1_28,Legacy windows without A1,pimavanserin,Pimavanserin 34 mg (single),28,34.33327791825151,21.479068766715297,48.456096813843416,15.0,0.0,0.01,0.013
+without_A1_28,Legacy windows without A1,sertindole,Sertindole 12 mg (single),28,25.387216822225632,11.38623135868658,39.730113575370325,5.0,0.146,0.346,0.264
+without_A1_28,Legacy windows without A1,clozapine,Clozapine 100 mg,28,27.062602454321535,15.394375981183401,36.0253412491575,8.0,0.183,0.334,0.107
+without_A1_28,Legacy windows without A1,blonanserin,Blonanserin 8 mg,28,32.13680085134612,18.810705535642718,47.0588866730932,14.0,0.0,0.001,0.041
+without_A1_28,Legacy windows without A1,perospirone,Perospirone 8 mg,28,25.587909579657328,14.190264831486646,39.17375258119523,5.0,0.066,0.252,0.193
+without_A1_28,Legacy windows without A1,xanomeline,Xanomeline 100 mg (algebraic stress test),28,38.61261246965489,25.792872124283573,56.634575666186564,18.0,0.0,0.0,0.002
+nonoverlap_all_24,"All receptors, non-overlapping windows",risperidone,Risperidone 2 mg,24,35.6205512328976,19.986731606548528,50.41877199504303,13.0,0.025,0.107,0.026
+nonoverlap_all_24,"All receptors, non-overlapping windows",paliperidone,Paliperidone 6 mg,24,29.460854265287995,17.08625059407705,39.329662657237385,7.0,0.037,0.214,0.058
+nonoverlap_all_24,"All receptors, non-overlapping windows",quetiapine,Quetiapine 50 mg,24,30.687723110559563,19.651438242758793,43.3047321547224,7.0,0.113,0.309,0.031
+nonoverlap_all_24,"All receptors, non-overlapping windows",aripiprazole,Aripiprazole 10 mg (single),24,31.813905345098902,21.16314454635991,43.74722832296154,9.0,0.008,0.05,0.014
+nonoverlap_all_24,"All receptors, non-overlapping windows",brexpiprazole,Brexpiprazole 2 mg (single),24,33.73623023163394,22.1302390709657,45.44384378710602,12.0,0.002,0.015,0.005
+nonoverlap_all_24,"All receptors, non-overlapping windows",cariprazine,Cariprazine 1.5 mg (single),24,41.844563397261766,28.165272236449727,54.63914669226319,18.0,0.0,0.0,0.0
+nonoverlap_all_24,"All receptors, non-overlapping windows",amisulpride,Amisulpride 50 mg,24,34.75255576486943,23.49057255614906,41.612815707252636,12.0,0.027,0.087,0.001
+nonoverlap_all_24,"All receptors, non-overlapping windows",levosulpiride,Levosulpiride 25 mg,24,39.17345785631609,28.754937927466372,47.659172121044335,16.0,0.0,0.005,0.0
+nonoverlap_all_24,"All receptors, non-overlapping windows",ziprasidone,Ziprasidone 40 mg,24,27.054940453059956,14.865142882578201,41.64242085516666,4.0,0.027,0.33,0.144
+nonoverlap_all_24,"All receptors, non-overlapping windows",lurasidone,Lurasidone 40 mg,24,34.20958509174963,16.98767819532959,49.10368984953932,11.0,0.007,0.059,0.059
+nonoverlap_all_24,"All receptors, non-overlapping windows",asenapine,Asenapine 5 mg,24,26.265483649199872,13.624834458378245,40.318035057090704,4.0,0.197,0.484,0.156
+nonoverlap_all_24,"All receptors, non-overlapping windows",iloperidone,Iloperidone 6 mg,24,31.87964299701073,18.847743842719392,45.388925034687595,10.0,0.004,0.053,0.036
+nonoverlap_all_24,"All receptors, non-overlapping windows",lumateperone,Lumateperone 42 mg,24,30.592114729019848,14.743954340450655,42.80993953972659,7.0,0.048,0.177,0.094
+nonoverlap_all_24,"All receptors, non-overlapping windows",pimavanserin,Pimavanserin 34 mg (single),24,37.53519163447455,22.76174719567182,52.74498961569095,14.0,0.0,0.018,0.005
+nonoverlap_all_24,"All receptors, non-overlapping windows",sertindole,Sertindole 12 mg (single),24,26.50092162426362,11.949337769274821,41.53598300115885,3.0,0.262,0.503,0.242
+nonoverlap_all_24,"All receptors, non-overlapping windows",clozapine,Clozapine 100 mg,24,32.426046204227674,19.955164248430563,42.467859063694725,10.0,0.136,0.248,0.026
+nonoverlap_all_24,"All receptors, non-overlapping windows",blonanserin,Blonanserin 8 mg,24,36.15702111617428,21.90586815911239,50.24384081861282,14.0,0.0,0.002,0.013
+nonoverlap_all_24,"All receptors, non-overlapping windows",perospirone,Perospirone 8 mg,24,27.75694756143085,15.671347747084301,40.10290020645898,4.5,0.107,0.339,0.12
+nonoverlap_all_24,"All receptors, non-overlapping windows",xanomeline,Xanomeline 100 mg (algebraic stress test),24,41.941137921545746,28.978028564295563,60.50380081621979,18.0,0.0,0.0,0.0
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",risperidone,Risperidone 2 mg,12,26.29803966947204,7.662272001775758,50.79823080860433,5.0,0.053,0.291,0.301
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",paliperidone,Paliperidone 6 mg,12,20.583065063204913,6.360383921823959,40.95860082425554,3.0,0.135,0.644,0.481
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",quetiapine,Quetiapine 50 mg,12,27.83144273127413,13.165359232520133,47.51647690183403,5.0,0.129,0.363,0.182
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",aripiprazole,Aripiprazole 10 mg (single),12,30.355261140586432,14.541035377262219,49.97924048097268,9.0,0.0,0.022,0.114
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",brexpiprazole,Brexpiprazole 2 mg (single),12,33.65042277915633,13.683483468488033,54.411738765075505,12.0,0.0,0.007,0.086
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",cariprazine,Cariprazine 1.5 mg (single),12,34.34062751121195,12.58300890860992,56.1730497468174,12.0,0.0,0.001,0.088
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",amisulpride,Amisulpride 50 mg,12,21.27174460262932,7.368611147992268,29.0416675172861,3.0,0.356,0.601,0.438
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",levosulpiride,Levosulpiride 25 mg,12,34.31587530789566,19.481808235749803,45.59164291996915,12.0,0.001,0.067,0.03
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",ziprasidone,Ziprasidone 40 mg,12,33.57474868122364,16.11062367073226,54.95806054837158,12.0,0.0,0.0,0.096
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",lurasidone,Lurasidone 40 mg,12,35.29182379004795,10.900518911991414,57.2398131429839,12.0,0.0,0.007,0.155
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",asenapine,Asenapine 5 mg,12,20.7662250321605,4.711321236573705,47.470131737270805,3.0,0.238,0.61,0.481
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",iloperidone,Iloperidone 6 mg,12,34.02214319998359,8.44535771586252,55.70355108832677,9.0,0.002,0.047,0.186
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",lumateperone,Lumateperone 42 mg,12,34.064482480565616,11.650262444101406,52.40711581797859,10.0,0.0,0.038,0.164
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",pimavanserin,Pimavanserin 34 mg (single),12,37.045087161908974,14.951238504490634,58.46186607208352,15.0,0.0,0.0,0.108
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",sertindole,Sertindole 12 mg (single),12,34.124771451955155,10.057670116321152,56.11297661826824,11.0,0.0,0.003,0.164
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",clozapine,Clozapine 100 mg,12,36.20287347999462,16.000469449892705,49.50144745935776,13.0,0.086,0.22,0.069
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",blonanserin,Blonanserin 8 mg,12,39.27753034431008,14.848088743925782,60.87633491078433,16.0,0.0,0.0,0.066
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",perospirone,Perospirone 8 mg,12,28.380470729111206,9.823353291807205,49.1732987585438,7.0,0.0,0.078,0.208
+cinv_core_nonoverlap_12,"CINV-core, non-overlapping windows",xanomeline,Xanomeline 100 mg (algebraic stress test),12,46.83206656320179,25.02800218276769,77.09776978128062,19.0,0.0,0.001,0.008
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",risperidone,Risperidone 2 mg,8,29.18548657736462,7.521260764312257,54.66892604819541,5.0,0.051,0.312,0.263
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",paliperidone,Paliperidone 6 mg,8,24.470946954268165,7.647204007681519,46.028676172014286,3.0,0.076,0.579,0.375
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",quetiapine,Quetiapine 50 mg,8,31.511149274379108,10.811121993725695,55.64318771465326,6.0,0.161,0.383,0.168
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",aripiprazole,Aripiprazole 10 mg (single),8,32.611189521980165,14.141085332384387,54.8898245516992,8.0,0.0,0.013,0.124
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",brexpiprazole,Brexpiprazole 2 mg (single),8,36.66115330604788,16.206921409729187,59.68637199370693,11.0,0.0,0.003,0.052
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",cariprazine,Cariprazine 1.5 mg (single),8,37.76954213551082,13.712785675425568,61.07031932195899,11.0,0.0,0.003,0.077
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",amisulpride,Amisulpride 50 mg,8,21.056880912986436,7.958259953027363,31.141580162068795,2.0,0.424,0.661,0.46
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",levosulpiride,Levosulpiride 25 mg,8,39.10126824832631,22.58412123203521,50.59103984420431,13.0,0.001,0.075,0.016
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",ziprasidone,Ziprasidone 40 mg,8,38.497430534232095,19.584242541585827,62.27445348022852,12.0,0.0,0.0,0.03
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",lurasidone,Lurasidone 40 mg,8,41.37666186092322,12.844386423249707,64.81423357812248,12.0,0.0,0.008,0.105
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",asenapine,Asenapine 5 mg,8,24.307583000644065,4.730503425092928,53.21239624784404,3.0,0.248,0.583,0.41
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",iloperidone,Iloperidone 6 mg,8,39.3023530607009,10.028050639085619,62.31288191465565,10.0,0.002,0.049,0.128
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",lumateperone,Lumateperone 42 mg,8,39.60637695696713,14.110062780449645,59.00350026248066,11.0,0.0,0.041,0.101
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",pimavanserin,Pimavanserin 34 mg (single),8,43.47064813601308,18.12053478873044,66.18575542390157,16.0,0.0,0.0,0.056
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",sertindole,Sertindole 12 mg (single),8,39.716879342011126,11.807988399209242,63.50310916572249,11.0,0.0,0.0,0.113
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",clozapine,Clozapine 100 mg,8,43.69577289866347,18.75750298334124,59.319982390730964,16.0,0.037,0.203,0.033
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",blonanserin,Blonanserin 8 mg,8,46.29552441478256,17.786722616543877,68.61140678602395,17.0,0.0,0.002,0.034
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",perospirone,Perospirone 8 mg,8,31.696000860483714,11.58845664593649,53.25645258753262,6.0,0.0,0.084,0.157
+cinv_core_acute_delayed_8,"CINV-core, acute and delayed",xanomeline,Xanomeline 100 mg (algebraic stress test),8,55.394106266476804,29.48529723755487,89.27106236002143,19.0,0.0,0.001,0.004
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,risperidone,Risperidone 2 mg,9,25.076307506221152,6.5235661758948025,51.99254952335619,5.0,0.065,0.364,0.355
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,paliperidone,Paliperidone 6 mg,9,16.92680898183032,5.3970008192114465,40.31722215895594,3.0,0.137,0.661,0.568
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,quetiapine,Quetiapine 50 mg,9,28.777386255498392,12.437560407474997,52.055554914240496,6.0,0.132,0.356,0.158
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,aripiprazole,Aripiprazole 10 mg (single),9,31.636445120445543,14.881771946137201,55.05563145353833,9.0,0.0,0.018,0.118
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,brexpiprazole,Brexpiprazole 2 mg (single),9,35.75893373229236,12.90448307899374,59.1147131971961,12.0,0.0,0.011,0.089
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,cariprazine,Cariprazine 1.5 mg (single),9,36.55597889090893,12.262655046433078,60.15283509657065,12.0,0.0,0.002,0.102
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,amisulpride,Amisulpride 50 mg,9,23.989610501561245,7.822145548362282,32.71737081037898,4.0,0.203,0.434,0.357
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,levosulpiride,Levosulpiride 25 mg,9,38.83897986074212,20.658210012183204,51.82508682188445,14.0,0.0,0.019,0.02
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,ziprasidone,Ziprasidone 40 mg,9,35.64229703190892,17.17612268944335,57.83851179556356,12.0,0.0,0.0,0.078
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,lurasidone,Lurasidone 40 mg,9,37.36613334808207,10.204862207396229,62.19321464685956,11.0,0.0,0.009,0.187
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,asenapine,Asenapine 5 mg,9,15.490695994913683,3.95914979062915,48.87750256102135,2.0,0.353,0.706,0.585
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,iloperidone,Iloperidone 6 mg,9,36.19523622601233,7.167518209825035,59.75109670173444,9.0,0.006,0.079,0.207
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,lumateperone,Lumateperone 42 mg,9,36.717013294447824,10.169625784055624,58.42192561437381,11.0,0.0,0.032,0.18
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,pimavanserin,Pimavanserin 34 mg (single),9,39.48012344483061,16.28256819891749,63.52282686391818,15.0,0.0,0.0,0.117
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,sertindole,Sertindole 12 mg (single),9,36.3674718602333,8.781697263224958,60.62111574541851,10.0,0.0,0.006,0.2
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,clozapine,Clozapine 100 mg,9,38.88706144146311,12.173081155377433,54.03518204725012,13.0,0.103,0.227,0.083
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,blonanserin,Blonanserin 8 mg,9,42.076992934341646,13.140279576418564,67.6134367531386,16.0,0.0,0.0,0.069
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,perospirone,Perospirone 8 mg,9,29.125262515724756,8.859958741393186,53.38771649926029,7.0,0.001,0.076,0.228
+cinv_core_without_5HT3_9,CINV-core without unresolved 5-HT3,xanomeline,Xanomeline 100 mg (algebraic stress test),9,52.987853592952035,27.41689262361337,88.3228382354226,19.0,0.0,0.0,0.005

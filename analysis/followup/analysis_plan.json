@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-31",
+  "status": "written before follow-up simulations; post hoc research extension, not independent preregistration",
+  "purpose": "source audit and method benchmarking; no clinical efficacy prediction or treatment selection",
+  "panel": [
+    "olanzapine",
+    "asenapine",
+    "amisulpride",
+    "haloperidol"
+  ],
+  "selection_reason": "reference drug, CINV clinical evidence and influential calibration discrepancy; not model rank selection",
+  "source_audit": {
+    "scope": "all eight receptor inputs and core PK/PET assumptions for four drugs; preserve unavailable and conflicting evidence",
+    "primary_sources_only_for_numeric_updates": true,
+    "no_functional_IC50_as_equilibrium_Ki": true,
+    "no_unverified_lower_bound_from_round_sentinel": true
+  },
+  "benchmark": {
+    "seed": 20261031,
+    "outer_datasets": 1000,
+    "draws_per_posterior": 4000,
+    "dimensions": "reference and four synthetic candidates; eight receptor-window coordinates",
+    "truth_prior_sd_log_u": 0.55,
+    "true_measurement_error_correlation": 0.5,
+    "methods": [
+      "complete_correct",
+      "complete_independent",
+      "complete_high_correlation",
+      "complete_understated_noise",
+      "missing_5HT3_propagated",
+      "missing_5HT3_fixed_placeholder"
+    ],
+    "estimands": [
+      "fixed true-profile distances",
+      "posterior probability each fixed candidate is closest",
+      "expected squared discrepancy under specified joint distribution"
+    ],
+    "evaluation": [
+      "95% distance credible-interval coverage averaged over declared prior-predictive experiments",
+      "multiclass Brier score",
+      "top-choice accuracy for posterior central profile, marginal mean profile, median draw-wise distance and nearest-profile probability",
+      "calibration bins",
+      "paired between-method differences and replicate sampling errors"
+    ],
+    "limits": "synthetic operating characteristics depend on declared generative prior; no calibration claim for real pharmacological rankings"
+  },
+  "reassessment": {
+    "preserve_legacy_parameterization": true,
+    "new_numeric_source_mappings_are_explicit_sensitivity_scenarios": true,
+    "unresolved_affinities_get_missingness_or_explicit_bounds_only": true,
+    "clinical_fit": false
+  },
+  "outputs": [
+    "source ledger and parameter audit CSVs",
+    "reproducible simulation scripts and tests",
+    "benchmark and conditional pharmacology results",
+    "scientific figures",
+    "research follow-up README and portable archive"
+  ],
+  "submission_package_policy": "read only; verify file hashes unchanged on completion"
+}

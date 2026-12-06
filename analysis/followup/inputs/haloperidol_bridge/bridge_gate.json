@@ -1,0 +1,21 @@
+{
+  "gate": "haloperidol regimen-matched mechanistic bridge",
+  "required_receptor_parameters_numeric": true,
+  "d2_anchor_direct_human_pet": true,
+  "h1_m1_human_single_protein_binding": true,
+  "five_ht3_human_in_vivo_anchor": false,
+  "pk_structural_uncertainty_resolved": false,
+  "trial_regimen_reproduced": true,
+  "simulation_validation_passed": true,
+  "independent_mechanistic_contrasts": 1,
+  "clinical_linked_feature_rank": 1,
+  "exploratory_mechanistic_simulation_allowed": true,
+  "integrated_clinical_efficacy_fit_allowed": false,
+  "decision": "ALLOW exploratory mechanistic bridge; BLOCK integrated clinical efficacy fit",
+  "blocking_reasons": [
+    "Only one independent olanzapine-haloperidol mechanistic contrast is available; rank is below two.",
+    "The 5-HT3 value is a cell-line functional IC50, not a human in-vivo occupancy anchor.",
+    "Human oral PK studies disagree materially on bioavailability and disposition.",
+    "The direct trial endpoints are nausea or emesis prevention, not standard complete response."
+  ]
+}

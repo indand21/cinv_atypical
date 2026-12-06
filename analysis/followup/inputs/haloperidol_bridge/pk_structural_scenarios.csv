@@ -1,0 +1,3 @@
+scenario,ka_1_h,tlag_h,CL_L_h,V_L,F,source,role
+Holley1983_70kg,1.8733707582701224,0.82,49.56,1246.0,0.65,PMID:6831826,oral/IV mechanistic structural scenario
+Chang1992_Chinese,1.8733707582701224,0.82,21.7,1754.3,0.35,PMID:1579624; absorption borrowed from PMID:6831826,patient-population structural sensitivity

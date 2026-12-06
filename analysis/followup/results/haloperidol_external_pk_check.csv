@@ -1,0 +1,4 @@
+pk_scenario,predicted_cmax_ng_ml,reported_cmax_ng_ml,cmax_ratio,predicted_auc0_60_ng_h_ml,reported_auc0_60_ng_h_ml,predicted_auc_inf_ng_h_ml,reported_auc_inf_ng_h_ml,source,interpretation
+pooled2011,3.4127214492934774,0.85,4.014966410933503,102.69672039270996,17.31,115.38461538461539,21.77,PMID:15918525; Korean healthy volunteers n=24,external transfer stress check across populations and studies; not independent validation of pooled source model
+Holley1983_70kg,2.3991994190211803,0.85,2.8225875517896237,59.21201467453599,17.31,65.5770782889427,21.77,PMID:15918525; Korean healthy volunteers n=24,external transfer stress check across populations and studies; not independent validation of pooled source model
+Chang1992,0.9648080449839171,0.85,1.1350682882163732,41.602586508603856,17.31,80.64516129032258,21.77,PMID:15918525; Korean healthy volunteers n=24,external transfer stress check across populations and studies; not independent validation of pooled source model

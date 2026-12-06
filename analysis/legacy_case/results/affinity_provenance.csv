@@ -1,0 +1,201 @@
+role,drug,receptor,ki_nM,affinity_status,source_check,subtype_status,clinical_qualified
+parent,olanzapine,D2,20.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine,D3,50.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine,5HT2A,4.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine,5HT2C,11.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine,5HT3,57.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine,H1,7.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine,M1,26.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine,alpha1,19.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,olanzapine_10,D2,20.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine_10,D3,50.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine_10,5HT2A,4.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine_10,5HT2C,11.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine_10,5HT3,57.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine_10,H1,7.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine_10,M1,26.0,unverified numeric model assumption,,not applicable,False
+parent,olanzapine_10,alpha1,19.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,risperidone,D2,3.1,unverified numeric model assumption,,not applicable,False
+parent,risperidone,D3,9.6,unverified numeric model assumption,,not applicable,False
+parent,risperidone,5HT2A,0.16,unverified numeric model assumption,,not applicable,False
+parent,risperidone,5HT2C,25.0,unverified numeric model assumption,,not applicable,False
+parent,risperidone,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,risperidone,H1,20.0,unverified numeric model assumption,,not applicable,False
+parent,risperidone,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,risperidone,alpha1,2.7,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,paliperidone,D2,2.8,unverified numeric model assumption,,not applicable,False
+parent,paliperidone,D3,4.4,unverified numeric model assumption,,not applicable,False
+parent,paliperidone,5HT2A,1.1,unverified numeric model assumption,,not applicable,False
+parent,paliperidone,5HT2C,48.0,unverified numeric model assumption,,not applicable,False
+parent,paliperidone,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,paliperidone,H1,19.0,unverified numeric model assumption,,not applicable,False
+parent,paliperidone,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,paliperidone,alpha1,4.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,quetiapine,D2,380.0,unverified numeric model assumption,,not applicable,False
+parent,quetiapine,D3,940.0,unverified numeric model assumption,,not applicable,False
+parent,quetiapine,5HT2A,220.0,unverified numeric model assumption,,not applicable,False
+parent,quetiapine,5HT2C,1500.0,unverified numeric model assumption,,not applicable,False
+parent,quetiapine,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,quetiapine,H1,11.0,unverified numeric model assumption,,not applicable,False
+parent,quetiapine,M1,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,quetiapine,alpha1,7.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,aripiprazole,D2,0.95,unverified numeric model assumption,,not applicable,False
+parent,aripiprazole,D3,0.8,unverified numeric model assumption,,not applicable,False
+parent,aripiprazole,5HT2A,8.7,unverified numeric model assumption,,not applicable,False
+parent,aripiprazole,5HT2C,76.0,unverified numeric model assumption,,not applicable,False
+parent,aripiprazole,5HT3,630.0,unverified numeric model assumption,,not applicable,False
+parent,aripiprazole,H1,28.0,unverified numeric model assumption,,not applicable,False
+parent,aripiprazole,M1,6800.0,unverified numeric model assumption,,not applicable,False
+parent,aripiprazole,alpha1,26.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,brexpiprazole,D2,0.3,unverified numeric model assumption,,not applicable,False
+parent,brexpiprazole,D3,1.1,unverified numeric model assumption,,not applicable,False
+parent,brexpiprazole,5HT2A,0.47,unverified numeric model assumption,,not applicable,False
+parent,brexpiprazole,5HT2C,34.0,unverified numeric model assumption,,not applicable,False
+parent,brexpiprazole,5HT3,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,brexpiprazole,H1,19.0,unverified numeric model assumption,,not applicable,False
+parent,brexpiprazole,M1,6700.0,unverified numeric model assumption,,not applicable,False
+parent,brexpiprazole,alpha1,0.17,unverified numeric model assumption,10.1124/jpet.114.213793; EMA/556923/2018,alpha1B match at 0.17 nM; matrix otherwise not harmonized,False
+parent,cariprazine,D2,0.49,unverified numeric model assumption,,not applicable,False
+parent,cariprazine,D3,0.085,unverified numeric model assumption,,not applicable,False
+parent,cariprazine,5HT2A,19.0,unverified numeric model assumption,,not applicable,False
+parent,cariprazine,5HT2C,134.0,unverified numeric model assumption,,not applicable,False
+parent,cariprazine,5HT3,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,cariprazine,H1,23.0,unverified numeric model assumption,,not applicable,False
+parent,cariprazine,M1,6800.0,unverified numeric model assumption,,not applicable,False
+parent,cariprazine,alpha1,155.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,amisulpride,D2,2.8,unverified numeric model assumption,,not applicable,False
+parent,amisulpride,D3,3.2,unverified numeric model assumption,,not applicable,False
+parent,amisulpride,5HT2A,8300.0,unverified numeric model assumption,,not applicable,False
+parent,amisulpride,5HT2C,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,amisulpride,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,amisulpride,H1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,amisulpride,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,amisulpride,alpha1,10000.0,declared operational sentinel; empirical censoring bound unverified,,unresolved or mixed subtype source,False
+parent,levosulpiride,D2,15.0,unverified numeric model assumption,,not applicable,False
+parent,levosulpiride,D3,20.0,unverified numeric model assumption,,not applicable,False
+parent,levosulpiride,5HT2A,5000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,levosulpiride,5HT2C,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,levosulpiride,5HT3,5000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,levosulpiride,H1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,levosulpiride,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,levosulpiride,alpha1,10000.0,declared operational sentinel; empirical censoring bound unverified,,unresolved or mixed subtype source,False
+parent,ziprasidone,D2,3.1,unverified numeric model assumption,,not applicable,False
+parent,ziprasidone,D3,7.2,unverified numeric model assumption,,not applicable,False
+parent,ziprasidone,5HT2A,0.4,unverified numeric model assumption,,not applicable,False
+parent,ziprasidone,5HT2C,1.3,unverified numeric model assumption,,not applicable,False
+parent,ziprasidone,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,ziprasidone,H1,47.0,unverified numeric model assumption,,not applicable,False
+parent,ziprasidone,M1,5100.0,unverified numeric model assumption,,not applicable,False
+parent,ziprasidone,alpha1,10.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,lurasidone,D2,1.0,unverified numeric model assumption,,not applicable,False
+parent,lurasidone,D3,15.7,unverified numeric model assumption,,not applicable,False
+parent,lurasidone,5HT2A,0.5,unverified numeric model assumption,,not applicable,False
+parent,lurasidone,5HT2C,415.0,unverified numeric model assumption,,not applicable,False
+parent,lurasidone,5HT3,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,lurasidone,H1,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,lurasidone,M1,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,lurasidone,alpha1,48.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,asenapine,D2,1.3,unverified numeric model assumption,,not applicable,False
+parent,asenapine,D3,0.42,unverified numeric model assumption,,not applicable,False
+parent,asenapine,5HT2A,0.06,unverified numeric model assumption,,not applicable,False
+parent,asenapine,5HT2C,0.03,unverified numeric model assumption,,not applicable,False
+parent,asenapine,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,asenapine,H1,1.0,unverified numeric model assumption,,not applicable,False
+parent,asenapine,M1,8130.0,unverified numeric model assumption,,not applicable,False
+parent,asenapine,alpha1,1.2,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,iloperidone,D2,6.3,unverified numeric model assumption,,not applicable,False
+parent,iloperidone,D3,7.1,unverified numeric model assumption,,not applicable,False
+parent,iloperidone,5HT2A,5.6,unverified numeric model assumption,,not applicable,False
+parent,iloperidone,5HT2C,43.0,unverified numeric model assumption,,not applicable,False
+parent,iloperidone,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,iloperidone,H1,473.0,unverified numeric model assumption,,not applicable,False
+parent,iloperidone,M1,4900.0,unverified numeric model assumption,,not applicable,False
+parent,iloperidone,alpha1,0.36,unverified numeric model assumption,FDA FANAPT prescribing information section 12.2,alpha1 family; subtype not specified by label,False
+parent,lumateperone,D2,32.0,unverified numeric model assumption,,not applicable,False
+parent,lumateperone,D3,100.0,unverified numeric model assumption,,not applicable,False
+parent,lumateperone,5HT2A,0.54,unverified numeric model assumption,,not applicable,False
+parent,lumateperone,5HT2C,173.0,unverified numeric model assumption,,not applicable,False
+parent,lumateperone,5HT3,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,lumateperone,H1,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,lumateperone,M1,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,lumateperone,alpha1,73.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,pimavanserin,D2,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,pimavanserin,D3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,pimavanserin,5HT2A,0.087,unverified numeric model assumption,,not applicable,False
+parent,pimavanserin,5HT2C,0.44,unverified numeric model assumption,,not applicable,False
+parent,pimavanserin,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,pimavanserin,H1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,pimavanserin,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,pimavanserin,alpha1,10000.0,declared operational sentinel; empirical censoring bound unverified,,unresolved or mixed subtype source,False
+parent,sertindole,D2,0.45,unverified numeric model assumption,,not applicable,False
+parent,sertindole,D3,2.0,unverified numeric model assumption,,not applicable,False
+parent,sertindole,5HT2A,0.2,unverified numeric model assumption,,not applicable,False
+parent,sertindole,5HT2C,0.9,unverified numeric model assumption,,not applicable,False
+parent,sertindole,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,sertindole,H1,130.0,unverified numeric model assumption,,not applicable,False
+parent,sertindole,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,sertindole,alpha1,1.4,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,clozapine,D2,160.0,unverified numeric model assumption,,not applicable,False
+parent,clozapine,D3,240.0,unverified numeric model assumption,,not applicable,False
+parent,clozapine,5HT2A,5.4,unverified numeric model assumption,,not applicable,False
+parent,clozapine,5HT2C,9.4,unverified numeric model assumption,,not applicable,False
+parent,clozapine,5HT3,95.0,unverified numeric model assumption,,not applicable,False
+parent,clozapine,H1,1.1,unverified numeric model assumption,,not applicable,False
+parent,clozapine,M1,1.9,unverified numeric model assumption,,not applicable,False
+parent,clozapine,alpha1,7.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,blonanserin,D2,0.14,unverified numeric model assumption,,not applicable,False
+parent,blonanserin,D3,0.5,unverified numeric model assumption,,not applicable,False
+parent,blonanserin,5HT2A,0.81,unverified numeric model assumption,,not applicable,False
+parent,blonanserin,5HT2C,26.0,unverified numeric model assumption,,not applicable,False
+parent,blonanserin,5HT3,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,blonanserin,H1,765.0,unverified numeric model assumption,,not applicable,False
+parent,blonanserin,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,blonanserin,alpha1,27.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,perospirone,D2,1.4,unverified numeric model assumption,,not applicable,False
+parent,perospirone,D3,3.0,unverified numeric model assumption,,not applicable,False
+parent,perospirone,5HT2A,0.6,unverified numeric model assumption,,not applicable,False
+parent,perospirone,5HT2C,30.0,unverified numeric model assumption,,not applicable,False
+parent,perospirone,5HT3,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,perospirone,H1,10.0,unverified numeric model assumption,,not applicable,False
+parent,perospirone,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,perospirone,alpha1,14.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+parent,xanomeline,D2,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,xanomeline,D3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,xanomeline,5HT2A,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,xanomeline,5HT2C,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,xanomeline,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+parent,xanomeline,H1,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+parent,xanomeline,M1,3.0,unverified numeric model assumption,,not applicable,False
+parent,xanomeline,alpha1,10000.0,declared operational sentinel; empirical censoring bound unverified,,unresolved or mixed subtype source,False
+metabolite,paliperidone,D2,2.8,unverified numeric model assumption,,not applicable,False
+metabolite,paliperidone,D3,4.4,unverified numeric model assumption,,not applicable,False
+metabolite,paliperidone,5HT2A,1.1,unverified numeric model assumption,,not applicable,False
+metabolite,paliperidone,5HT2C,48.0,unverified numeric model assumption,,not applicable,False
+metabolite,paliperidone,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+metabolite,paliperidone,H1,19.0,unverified numeric model assumption,,not applicable,False
+metabolite,paliperidone,M1,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+metabolite,paliperidone,alpha1,4.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+metabolite,norquetiapine,D2,50.0,unverified numeric model assumption,,not applicable,False
+metabolite,norquetiapine,D3,100.0,unverified numeric model assumption,,not applicable,False
+metabolite,norquetiapine,5HT2A,2.9,unverified numeric model assumption,,not applicable,False
+metabolite,norquetiapine,5HT2C,30.0,unverified numeric model assumption,,not applicable,False
+metabolite,norquetiapine,5HT3,10000.0,declared operational sentinel; empirical censoring bound unverified,,not applicable,False
+metabolite,norquetiapine,H1,14.0,unverified numeric model assumption,,not applicable,False
+metabolite,norquetiapine,M1,38.0,unverified numeric model assumption,,not applicable,False
+metabolite,norquetiapine,alpha1,30.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+metabolite,dehydroaripiprazole,D2,0.5,unverified numeric model assumption,,not applicable,False
+metabolite,dehydroaripiprazole,D3,1.0,unverified numeric model assumption,,not applicable,False
+metabolite,dehydroaripiprazole,5HT2A,10.0,unverified numeric model assumption,,not applicable,False
+metabolite,dehydroaripiprazole,5HT2C,100.0,unverified numeric model assumption,,not applicable,False
+metabolite,dehydroaripiprazole,5HT3,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+metabolite,dehydroaripiprazole,H1,40.0,unverified numeric model assumption,,not applicable,False
+metabolite,dehydroaripiprazole,M1,6800.0,unverified numeric model assumption,,not applicable,False
+metabolite,dehydroaripiprazole,alpha1,30.0,unverified numeric model assumption,,unresolved or mixed subtype source,False
+metabolite,DDCAR,D2,0.6,unverified numeric model assumption,,not applicable,False
+metabolite,DDCAR,D3,0.1,unverified numeric model assumption,,not applicable,False
+metabolite,DDCAR,5HT2A,20.0,unverified numeric model assumption,,not applicable,False
+metabolite,DDCAR,5HT2C,140.0,unverified numeric model assumption,,not applicable,False
+metabolite,DDCAR,5HT3,1000.0,unresolved round input; measurement or censoring status unverified,,not applicable,False
+metabolite,DDCAR,H1,25.0,unverified numeric model assumption,,not applicable,False
+metabolite,DDCAR,M1,6800.0,unverified numeric model assumption,,not applicable,False
+metabolite,DDCAR,alpha1,160.0,unverified numeric model assumption,,unresolved or mixed subtype source,False

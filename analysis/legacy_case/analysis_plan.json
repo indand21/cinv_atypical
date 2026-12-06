@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-30",
+  "revision": "v2",
+  "status": "defined before revised simulations",
+  "purpose": "exploratory examination of source, structural and dependence assumptions; no efficacy ranking",
+  "grade_c_widths": [
+    "all 12 historical residuals",
+    "leave out amisulpride D2; influence sensitivity, not a qualified replacement"
+  ],
+  "cross_drug_potency_latent_correlations": [
+    0,
+    0.5,
+    1
+  ],
+  "cross_drug_pk": "independent for every correlation scenario",
+  "same_molecule": "all molecular and PK draws shared between olanzapine doses",
+  "replicates": 20,
+  "draws_per_replicate": 1000,
+  "seed": 20261030,
+  "mcse_target_median_pp": 0.25,
+  "mcse_target_nearest_probability": 0.01,
+  "features": [
+    "core 0-120 h with and without 5HT3",
+    "core 0-336 h with and without 5HT3",
+    "all nonoverlapping coordinates with and without alpha1",
+    "historical 32 and omission counterparts"
+  ],
+  "unresolved_round_inputs": "1000 and 5000 status unresolved; 10000 historically declared operational sentinel. Never classified as verified measurements.",
+  "round_input_stress": "multiply round 1000/5000/10000 nM entries by 0.1, 1, 10 in deterministic stress scenarios; no probability or empirical bounds assigned",
+  "clinical": "retain 8 separate endpoints; exact beta integration; baseline-risk and margin sensitivity; six correlated endpoints from Dulal and two other trials",
+  "legacy_geometry": "retain corrected rank results as hypothetical geometry; explicitly discuss alpha1 estimability versus biological relevance",
+  "no_new_efficacy_fit": true,
+  "post_hoc_revision": true,
+  "initial_replicates": 10,
+  "precision_expansion_reason": "Initial maximum restricted-panel median MCSE 0.329586 exceeded the 0.25 pp target; expanded to 20 independent replicates using the same first 10 seeds",
+  "precision_expansion_date": "2026-10-30"
+}

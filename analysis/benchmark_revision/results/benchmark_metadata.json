@@ -1,0 +1,97 @@
+{
+  "design_methods": {
+    "archived_independent_windows": [
+      "complete_correct",
+      "complete_independent",
+      "complete_high_correlation",
+      "complete_understated_noise",
+      "missing_5HT3_propagated",
+      "missing_5HT3_fixed_placeholder",
+      "missing_5HT3_reference_decoupled",
+      "missing_5HT3_independent_placeholder",
+      "two_missing_propagated",
+      "two_missing_independent_placeholder"
+    ],
+    "nonparallel_correlated_windows": [
+      "complete_correct",
+      "two_missing_propagated",
+      "two_missing_independent_placeholder"
+    ]
+  },
+  "archived_replay_max_absolute_difference": {
+    "coverage": 0.0,
+    "interval_width_pp": 7.105427357601002e-15,
+    "brier": 4.440892098500626e-16,
+    "correct_p_closest": 0.0
+  },
+  "cases": 1000,
+  "draws_per_case": 4000,
+  "seed": 20261031,
+  "inner_binomial_mcse_upper_bound": 0.007905694150420948,
+  "archived_truth_sha256": "224dbf89dd43fa8319b391c4fbd7b582a0e30c664980c01697a8d4ea44549937",
+  "source_script_sha256": "28cca1ddc79a02d5076e1da809dd9379b10a59c4f0dc6afe10a71b8a9554e48c",
+  "numpy": "2.5.2",
+  "pandas": "2.3.3",
+  "missing_coordinates": [
+    "5HT3_acute",
+    "5HT3_delayed"
+  ],
+  "symmetric_profiles": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "asymmetric_profiles": [
+    1,
+    2
+  ],
+  "placeholder_log_u": -6.907755278982137,
+  "placeholder_sd_log_u": 0.02,
+  "corrected_fill": "Artificial error SD 0.02. All covariances linking any artificial observation to another observation are zero. Measured-measured error covariances are preserved.",
+  "reference_only": "Only reference-to-artificial error correlations are zeroed. Inter-candidate correlations remain 0.5.",
+  "propagated": "Remove the missing observations from the joint likelihood and integrate over the missing latent coordinates.",
+  "stress_receptor_offsets_by_profile": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      -0.5,
+      0.2,
+      -0.2
+    ],
+    [
+      -0.25,
+      0.35,
+      -0.4,
+      0.3
+    ],
+    [
+      0.4,
+      0.3,
+      -0.5,
+      -0.2
+    ],
+    [
+      -0.6,
+      -0.1,
+      0.35,
+      0.35
+    ]
+  ],
+  "stress_receptor_order": [
+    "D2",
+    "5HT3",
+    "H1",
+    "M1"
+  ],
+  "stress_prior_correlation_same_profile_same_receptor_across_windows": 0.65,
+  "stress_details": "Synthetic latent effects within an acute/delayed receptor pair have correlation 0.65. Five profile-specific offset vectors are added to the original means in both windows. Original innovations and measurement errors are reused. The fitted prior matches this generator; cross-window measurement errors are independent.",
+  "mcse": "Empirical SD of the case-level metric divided by sqrt(number of datasets). Paired standard errors use within-dataset differences. Coverage and width average the four candidates within each case.",
+  "nearest_choice": "Highest posterior probability of closest; truth and picks use one-based candidate labels in revision output.",
+  "scope": "Descriptive, prior-predictive benchmark with imposed missingness. The source datasets match neither a fitted human exposure model nor outcome data."
+}
