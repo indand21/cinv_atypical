@@ -1,6 +1,6 @@
 Source and dependence assumptions in antipsychotic exposure receptor comparisons for chemotherapy induced nausea and vomiting
 Journal of Pharmacokinetics and Pharmacodynamics
-Anand Srinivasan; Abhishek Anil; Archana AS; Debasish Hota
+Anand Srinivasan; Abhishek Anil; Archana AS; Tarun Kumar M V
 Department of Pharmacology, All India Institute of Medical Sciences, Bhubaneswar, India
 
 CURRENT ANALYSIS
