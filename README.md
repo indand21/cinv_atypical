@@ -1,6 +1,6 @@
 # OCCUPY CINV reproducibility files
 
-Companion code and data for **Reliability of antipsychotic receptor profile comparisons for chemotherapy-induced nausea and vomiting: a simulation-based pharmacometric study**, by Anand Srinivasan, Abhishek Anil, Archana AS, and Debasish Hota.
+Companion code and data for **Receptor blockade of antipsychotics relative to olanzapine for chemotherapy-induced nausea and vomiting: a pharmacometric analysis**, by Archana AS, Abhishek Anil, Tarun Kumar M V, and Anand Srinivasan.
 
 The study examines how potency calibration, correlated measurement errors, and missing receptor measurements affect modeled antipsychotic profile comparisons with olanzapine. The computational inputs are published aggregate observations, literature-derived pharmacology, and synthetic datasets. The comparisons describe modeled receptor engagement. Clinical benefit and safety require independent evidence under the intended antiemetic regimen.
 
